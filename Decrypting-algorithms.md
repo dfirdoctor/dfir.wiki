@@ -26,6 +26,8 @@ Standard algorithm boot-mode:
 
 ## LUKS
 Same command for system drive and non system drive.
+
 <code>dd if=container.dd of=header.luks bs=512 count=4097</code>
+
 <code>dd if=/dev/sda1 of=header.luks bs=512 count=4097</code>
 
