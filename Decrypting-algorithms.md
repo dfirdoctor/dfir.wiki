@@ -1,5 +1,6 @@
 # Decrypting algorithms
 Some command lines and information about regular alogrithms.
+Easy extraction method to obtain the hashes. 
 
 ## Truecrypt 
 Standard algorithm container:
@@ -22,4 +23,9 @@ Standard algorithm boot-mode:
 
 ### Extract hash for boot-mode / system drive
 <code>dd if=container.dd of=VC-hash.hash bs=1 skip=31744 count=512</code>
+
+## LUKS
+Same command for system drive and non system drive.
+<code>dd if=container.dd of=header.luks bs=512 count=4097</code>
+<code>dd if=/dev/sda1 of=header.luks bs=512 count=4097</code>
 
